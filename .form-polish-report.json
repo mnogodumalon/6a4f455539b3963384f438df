@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Wartungsfirmen": {
+      "placeholders_set": 10,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdatenverwaltung einer Wartungsfirma – keine Berechnung, keine Datumspaare, keine numerischen Felder mit Abhängigkeiten."
+    },
+    "Medizingeräte": {
+      "placeholders_set": 11,
+      "defaults_keys": ["pruefstatus"],
+      "computed_keys": [],
+      "reason": "Dokumentverwaltung von Medizingeräten mit Wartungs- und Prüffristen – keine Preisberechnung, keine Mengen-Multiplikationen, keine applookup-Targets mit Preisverhältnis. pruefstatus erhält Default 'aktuell' (Normalzustand bei Neuanlage)."
+    }
+  }
+}

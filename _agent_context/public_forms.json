@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "wartungsfirmen",
+      "app_id": "6a4f453ec3c6faeef8dda3b9",
+      "path": "/rest/apps/6a4f453ec3c6faeef8dda3b9/records",
+      "allowed_fields": [
+        "firmenname",
+        "kontakt_vorname",
+        "kontakt_nachname",
+        "telefon",
+        "email",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort",
+        "bemerkungen_firma"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Wartungsfirmen — Formular"
+    },
+    {
+      "entity": "medizingeraete",
+      "app_id": "6a4f45402006185f4470e89c",
+      "path": "/rest/apps/6a4f45402006185f4470e89c/records",
+      "allowed_fields": [
+        "bezeichnung",
+        "seriennummer",
+        "hersteller",
+        "raum",
+        "raum_sonstiges",
+        "letzte_pruefung",
+        "naechste_mtk",
+        "naechste_wartung",
+        "art_massnahme",
+        "pruefstatus",
+        "bemerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Medizingeräte — Formular"
+    }
+  ]
+}

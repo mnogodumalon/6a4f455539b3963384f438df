@@ -1,0 +1,3 @@
+- Wartungsfirmen (wartungsfirmen): firmenname[string/text], kontakt_vorname[string/text], kontakt_nachname[string/text], telefon[string/tel], email[string/email], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], bemerkungen_firma[string/textarea]
+- Medizingeräte (medizingeraete): bezeichnung[string/text], seriennummer[string/text], hersteller[string/text], raum[lookup/select], raum_sonstiges[string/text], letzte_pruefung[date/date], naechste_mtk[date/date], naechste_wartung[date/date], art_massnahme[multiplelookup/checkbox], pruefstatus[lookup/select], wartungsfirma[applookup/select], bemerkungen[string/textarea], pruefbericht[file]
+  → wartungsfirma links to app_id 6a4f453ec3c6faeef8dda3b9

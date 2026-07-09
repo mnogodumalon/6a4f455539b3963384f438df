@@ -1,0 +1,28 @@
+{
+  "WartungsfirmenDialog.tsx": {
+    "firmenname": "z. B. Wartung Plus GmbH",
+    "kontakt_vorname": "z. B. Hans",
+    "kontakt_nachname": "z. B. Müller",
+    "telefon": "z. B. 0511 123456",
+    "email": "kontakt@firma.de",
+    "strasse": "z. B. Königstraße",
+    "hausnummer": "z. B. 42 B",
+    "plz": "z. B. 30167",
+    "ort": "z. B. Hannover",
+    "bemerkungen_firma": "Besonderheiten, bevorzugte Kontaktzeiten, Service-Level..."
+  },
+  "MedizingeraeteDialog.tsx": {
+    "bezeichnung": "z. B. Elektrokardiograph",
+    "seriennummer": "z. B. EKG-2024-001",
+    "hersteller": "z. B. Philips Healthcare",
+    "raum": "Wähle einen Raum",
+    "raum_sonstiges": "z. B. Stationsflur Ebene 2",
+    "letzte_pruefung": "Wann wurde zuletzt geprüft?",
+    "naechste_mtk": "Wann erfolgt die nächste MTK?",
+    "naechste_wartung": "Wann ist die nächste Wartung?",
+    "art_massnahme": "Welche Maßnahmen sind fällig?",
+    "pruefstatus": "Wähle den aktuellen Status",
+    "wartungsfirma": "Welche Firma betreut dieses Gerät?",
+    "bemerkungen": "Besonderheiten, Schäden, Reparaturhistorie..."
+  }
+}
